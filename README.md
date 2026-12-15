@@ -2,6 +2,9 @@
 
 [![Run Automated Tests](https://github.com/Rizuuk/automation_exercise_project/actions/workflows/tests.yml/badge.svg)](https://github.com/Rizuuk/automation_exercise_project/actions/workflows/tests.yml)
 
+📊 **[Посмотреть актуальный Allure-отчет](https://rizuuk.github.io/automation_exercise_project/)**
+
+
 Это гибридный фреймворк автоматизации UI и API для e-commerce платформы [automationexercise.com](https://automationexercise.com). Проект разработан для демонстрации навыков построения поддерживаемой тестовой архитектуры: в нем реализованы паттерн Page Object Model, генерация тестовых данных, независимый запуск проверок, CI/CD в GitHub Actions и отчетность в Allure.
 
 ## Стек технологий
