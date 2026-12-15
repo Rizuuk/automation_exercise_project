@@ -30,14 +30,6 @@ jobs:
       - name: Run tests
         run: pytest --alluredir=allure-results
 
-      - name: Get Allure history
-        uses: actions/checkout@v4
-        if: always()
-        continue-on-error: true
-        with:
-          ref: gh-pages
-          path: gh-pages
-
       - name: Allure Report action
         uses: simple-elf/allure-report-action@master
         if: always()
