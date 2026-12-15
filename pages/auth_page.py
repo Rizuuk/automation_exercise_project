@@ -46,7 +46,7 @@ class AuthPage(BasePage):
         self.signup_button.click()
     
     @allure.step("Начало регистрации пользователя '{username}' ({email})") 
-    def registration_as(self, username: str, email: str) -> None:
+    def registration_as(self, username: str, email: str) -> AccountCreationPage:
         self.open_page()
         self.check_visible_auth_form()
         self.fill_registration_form(

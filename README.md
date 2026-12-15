@@ -56,6 +56,14 @@ pytest -m api
 # Открытие отчета Allure в браузере
 allure serve allure-results
 ```
+
+### 4. Запуск в Docker (альтернативный способ)
+Если установлен Docker, можно запустить тесты в изолированном контейнере без настройки локального окружения:
+```bash
+# Сборка образа и запуск всех тестов
+docker-compose up --build
+```
+
 ## Структура проекта
 ```
 automation_exercise_project
@@ -87,5 +95,7 @@ automation_exercise_project
 │   	└── test_products_api.py
 ├── conftest.py
 ├── pytest.ini
+├── Dockerfile
+├── docker-compose.yml
 └── requirements.txt
 ```
