@@ -26,8 +26,11 @@ class ProductsPage(BasePage):
     @allure.step("Добавление товара '{product_name}' в корзину")    
     def add_product_to_cart_by_name(self, product_name: str):
         product_card = self.page.locator(".product-image-wrapper").filter(has_text=product_name)
+        product_card.scroll_into_view_if_needed()
         product_card.hover()
-        product_card.locator(".product-overlay .add-to-cart").click()
+        overlay_btn = product_card.locator(".product-overlay .add-to-cart")
+        overlay_btn.wait_for(state="visible")
+        overlay_btn.click()
     
     @allure.step("Нажатие кнопки продолжения покупок (Continue Shopping)")    
     def continue_shopping_button_click(self):

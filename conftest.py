@@ -14,7 +14,7 @@ fake = Faker()
 def user_data() -> dict[str, str]:
     dob = fake.date_of_birth(minimum_age=18, maximum_age=90)
     return {
-        "email": fake.email(),
+        "email": fake.unique.email(domain="rizzuk-qa.test"),
         "password": fake.password(),
         "username": fake.first_name(),
         "first_name": fake.first_name(),
